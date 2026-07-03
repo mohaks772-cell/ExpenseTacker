@@ -1,0 +1,14 @@
+food,234
+food,250
+movie,500
+food,450
+shoping,670
+travel,700
+food,250
+travel,245
+food,600
+shoping,1200
+food,234
+shoping,6799
+food,654
+food,600
